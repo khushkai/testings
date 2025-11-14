@@ -1,0 +1,9 @@
+/api
+    /index.php
+    /config.php
+    /controllers/
+        /userController.php
+    /models/
+        /userModel.php
+    /responses/
+        /response.php
